@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>RouteXpress | Login</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="routexpress.css" />
+  </head>
+  <body>
+    <div class="auth">
+      <div class="l">
+        <div class="logo">RouteXpress</div>
+        <h2>Logística inteligente em tempo real.</h2>
+        <ul>
+          <li>✓ Rotas otimizadas automaticamente</li>
+          <li>✓ Frota rastreada em um único mapa</li>
+          <li>✓ Comprovação digital de entregas</li>
+        </ul>
+      </div>
+      <div class="r">
+      <form class="box" id="form-login" novalidate>
+        <h3>Bem-vindo de volta</h3>
+        <p>Acesse sua plataforma de gestão.</p>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="exemplo@routexpress.com" required />
+        <label for="senha">Senha</label>
+        <input id="senha" name="senha" type="password" autocomplete="current-password" placeholder="Sua senha secreta" required />
+        <p class="erro" id="erro" role="alert" hidden></p>
+        <button class="btn" type="submit">Acessar plataforma</button>
+        <div class="lk"><a href="recuperar.html">Esqueceu a senha?</a><a href="cadastro.html">Criar conta</a></div>
+      </form>
+    </div>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>

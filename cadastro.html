@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>RouteXpress | Criar Conta</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="routexpress.css" />
+  </head>
+  <body>
+    <div class="auth">
+      <div class="l">
+        <div class="logo">RouteXpress</div>
+        <h2>Logística inteligente em tempo real.</h2>
+        <ul>
+          <li>✓ Rotas otimizadas automaticamente</li>
+          <li>✓ Frota rastreada em um único mapa</li>
+          <li>✓ Comprovação digital de entregas</li>
+        </ul>
+      </div>
+      <div class="r">
+      <form class="box" id="form-cadastro" style="max-width: 440px" novalidate>
+        <h3>Criar conta</h3>
+        <p>Cadastre sua empresa ou frota agora.</p>
+        <label for="nome">Nome completo / Razão social</label>
+        <input id="nome" name="nome" autocomplete="name" placeholder="Como deseja ser chamado?" required />
+        <label for="email">E-mail corporativo</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="contato@empresa.com" required />
+        <label for="tipo">Eu sou</label>
+        <select id="tipo" name="tipo">
+          <option value="op">Operador Logístico (Empresa)</option>
+          <option value="driver">Motorista Particular</option>
+          <option value="client">Cliente Final</option>
+        </select>
+        <div class="fr">
+          <div><label for="senha">Senha</label><input id="senha" name="senha" type="password" autocomplete="new-password" placeholder="Mín. 8 caracteres" required /></div>
+          <div><label for="confirmar">Confirmar senha</label><input id="confirmar" name="confirmar" type="password" autocomplete="new-password" placeholder="Repita a senha" required /></div>
+        </div>
+        <p class="erro" id="erro" role="alert" hidden></p>
+        <button class="btn" type="submit">Criar minha conta</button>
+        <div class="lk" style="justify-content: center; gap: 6px; font-weight: 500; color: var(--mut)">Já possui uma conta? <a href="login.html" style="color: var(--p); font-weight: 600">Faça login</a></div>
+      </form>
+    </div>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>

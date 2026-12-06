@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>RouteXpress | Gestão de Motoristas</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="routexpress.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="side">
+        <div class="logo g">RouteXpress</div>
+        <a class="mi" href="dashboard.html">📊 Dashboard</a
+        ><a class="mi" href="entregas.html">🚚 Entregas</a
+        ><a class="mi on" href="motoristas.html">🧑‍✈️ Motoristas</a
+        ><a class="mi" href="roteirizacao.html">📍 Roteirização</a
+        ><a class="mi" href="produtos.html">📦 Produtos</a
+        ><a class="mi" href="configuracoes.html">⚙️ Configurações</a
+        ><a class="mi out" href="conheca.html">↩ Sair</a>
+      </aside>
+      <div class="main">
+        <div class="top">
+          <div>
+            <h2>Gestão de motoristas</h2>
+            <small>Disponibilidade e desempenho da equipe</small>
+          </div>
+          <div style="display: flex; gap: 10px">
+            <button class="btn s l">Relatórios</button
+            ><button class="btn s">+ Cadastrar motorista</button>
+          </div>
+        </div>
+        <div class="body">
+          <div class="dg">
+            <div class="dc">
+              <div class="dh">
+                <div class="av">RO</div>
+                <div>
+                  <h4>Ricardo Oliveira</h4>
+                  <p>
+                    <span class="dot" style="background: #22c55e"></span
+                    >Disponível
+                  </p>
+                </div>
+              </div>
+              <div class="ds">
+                <div><small>Entregas hoje</small><b>14</b></div>
+                <div><small>Avaliação</small><b>4.9 ⭐</b></div>
+              </div>
+              <p>🚚 Veículo: Mercedes Sprinter (ABC-1234)</p>
+              <button class="btn l s">Ver perfil detalhado</button>
+            </div>
+            <div class="dc">
+              <div class="dh">
+                <div class="av">AP</div>
+                <div>
+                  <h4>Ana Paula Souza</h4>
+                  <p>
+                    <span class="dot" style="background: #ff914d"></span>Em rota
+                    (Rota #44)
+                  </p>
+                </div>
+              </div>
+              <div class="ds">
+                <div><small>Entregas hoje</small><b>08</b></div>
+                <div><small>Avaliação</small><b>4.8 ⭐</b></div>
+              </div>
+              <p>🚚 Veículo: Fiat Fiorino (XYZ-9876)</p>
+              <button class="btn l s">Ver perfil detalhado</button>
+            </div>
+            <div class="dc">
+              <div class="dh">
+                <div class="av">CA</div>
+                <div>
+                  <h4>Carlos Alberto</h4>
+                  <p>
+                    <span class="dot" style="background: #bbb"></span>Offline
+                  </p>
+                </div>
+              </div>
+              <div class="ds">
+                <div><small>Entregas hoje</small><b>--</b></div>
+                <div><small>Avaliação</small><b>5.0 ⭐</b></div>
+              </div>
+              <p>🚚 Veículo: VW Delivery (EFG-5544)</p>
+              <button class="btn l s">Ver perfil detalhado</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>

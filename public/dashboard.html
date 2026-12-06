@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>RouteXpress | Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="routexpress.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="shell">
+      <aside class="side">
+        <div class="logo g">RouteXpress</div>
+        <a class="mi on" href="dashboard.html">📊 Dashboard</a
+        ><a class="mi" href="entregas.html">🚚 Entregas</a
+        ><a class="mi" href="motoristas.html">🧑‍✈️ Motoristas</a
+        ><a class="mi" href="roteirizacao.html">📍 Roteirização</a
+        ><a class="mi" href="produtos.html">📦 Produtos</a
+        ><a class="mi" href="configuracoes.html">⚙️ Configurações</a
+        ><a class="mi out" href="conheca.html">↩ Sair</a>
+      </aside>
+      <div class="main">
+        <div class="top">
+          <div>
+            <h2>Painel de controle logístico</h2>
+            <small>Visão geral da operação de hoje</small>
+          </div>
+          <div class="me">
+            Olá, <b>Admin Route</b>
+            <div class="av">AR</div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="stats">
+            <div class="st">
+              <p>Em trânsito</p>
+              <h3>42</h3>
+              <div class="bars" style="--c: #8c52ff">
+                <span style="height: 40%"></span
+                ><span style="height: 65%"></span
+                ><span style="height: 50%"></span
+                ><span style="height: 80%"></span
+                ><span style="height: 60%"></span
+                ><span style="height: 90%"></span
+                ><span style="height: 100%"></span>
+              </div>
+            </div>
+            <div class="st">
+              <p>Atrasos críticos</p>
+              <h3>05</h3>
+              <div class="bars" style="--c: #d7586d">
+                <span style="height: 40%"></span
+                ><span style="height: 65%"></span
+                ><span style="height: 50%"></span
+                ><span style="height: 80%"></span
+                ><span style="height: 60%"></span
+                ><span style="height: 90%"></span
+                ><span style="height: 100%"></span>
+              </div>
+            </div>
+            <div class="st">
+              <p>Aguardando coleta</p>
+              <h3>12</h3>
+              <div class="bars" style="--c: #ff914d">
+                <span style="height: 40%"></span
+                ><span style="height: 65%"></span
+                ><span style="height: 50%"></span
+                ><span style="height: 80%"></span
+                ><span style="height: 60%"></span
+                ><span style="height: 90%"></span
+                ><span style="height: 100%"></span>
+              </div>
+            </div>
+            <div class="st">
+              <p>Concluídas (hoje)</p>
+              <h3>128</h3>
+              <div class="bars" style="--c: #22c55e">
+                <span style="height: 40%"></span
+                ><span style="height: 65%"></span
+                ><span style="height: 50%"></span
+                ><span style="height: 80%"></span
+                ><span style="height: 60%"></span
+                ><span style="height: 90%"></span
+                ><span style="height: 100%"></span>
+              </div>
+            </div>
+          </div>
+          <div class="two">
+            <div class="pn">
+              <h4>📦 Últimas atualizações</h4>
+              <table>
+                <tr>
+                  <th>ID</th>
+                  <th>Destino</th>
+                  <th>Motorista</th>
+                  <th>Status</th>
+                  <th></th>
+                </tr>
+                <tr>
+                  <td><b>#RX772</b></td>
+                  <td>São Paulo, SP</td>
+                  <td>Marcos Silva</td>
+                  <td><span class="bd b1">Em rota</span></td>
+                  <td><button class="lnk">Ver</button></td>
+                </tr>
+                <tr>
+                  <td><b>#RX768</b></td>
+                  <td>Curitiba, PR</td>
+                  <td>Ricardo Lima</td>
+                  <td><span class="bd b4">Atrasado</span></td>
+                  <td><button class="lnk">Ver</button></td>
+                </tr>
+                <tr>
+                  <td><b>#RX765</b></td>
+                  <td>Rio de Janeiro, RJ</td>
+                  <td>Ana Paula</td>
+                  <td><span class="bd b1">Em rota</span></td>
+                  <td><button class="lnk">Ver</button></td>
+                </tr>
+              </table>
+            </div>
+            <div class="pn">
+              <h4>📍 Visão da frota</h4>
+              <div class="mapw">
+                <div id="map" class="gmap"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="maps.js"></script>
+  <script src="auth.js"></script>
+  </body>
+</html>
